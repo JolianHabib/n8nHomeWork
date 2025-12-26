@@ -1,0 +1,111 @@
+=<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mykonos</title>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 80%;
+            margin: 40px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .hero {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .about {
+            margin-bottom: 40px;
+        }
+        .top-attractions {
+            margin-bottom: 40px;
+        }
+        .local-tips {
+            margin-bottom: 40px;
+        }
+        .map {
+            margin-bottom: 20px;
+        }
+        .photos {
+            margin-bottom: 40px;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        .marker {
+            position: relative;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: red;
+            top: -10px;
+            left: -10px;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Mykonos</h1>
+            <p>A Greek island paradise with crystal-clear waters and vibrant nightlife.</p>
+        </div>
+        <div class="about">
+            <h2>About Mykonos</h2>
+            <p>Mykonos is a Greek island in the Cyclades group in the Aegean Sea. It's known for its vibrant nightlife, beautiful beaches, and charming whitewashed houses.</p>
+            <p>The island has a rich history, with evidence of human habitation dating back to the 10th century BC. Today, Mykonos is a popular tourist destination, attracting visitors from all over the world with its stunning scenery and lively atmosphere.</p>
+        </div>
+        <div class="top-attractions">
+            <h2>Top Attractions</h2>
+            <div class="attraction">
+                <h3>Paradise Beach</h3>
+                <p>Paradise Beach is one of the most popular beaches in Mykonos, known for its crystal-clear waters and vibrant party atmosphere.</p>
+                <p>The beach is surrounded by tall trees and offers a range of amenities, including sun loungers, umbrellas, and water sports.</p>
+                <p>Coordinates: 37.4553, 25.3751</p>
+            </div>
+            <div class="attraction">
+                <h3>Mykonos Town</h3>
+                <p>Mykonos Town is the capital and largest town of the island, known for its charming whitewashed houses, narrow streets, and vibrant nightlife.</p>
+                <p>The town has a rich history, with evidence of human habitation dating back to the 10th century BC.</p>
+                <p>Coordinates: 37.4503, 25.3731</p>
+            </div>
+            <div class="attraction">
+                <h3>Super Paradise Beach</h3>
+                <p>Super Paradise Beach is a secluded beach located on the south coast of Mykonos, known for its crystal-clear waters and stunning scenery.</p>
+                <p>The beach is surrounded by tall trees and offers a range of amenities, including sun loungers, umbrellas, and water sports.</p>
+                <p>Coordinates: 37.4353, 25.3651</p>
+            </div>
+        </div>
+        <div class="local-tips">
+            <h2>Local Tips</h2>
+            <ul>
+                <li>Try the local seafood and Greek cuisine.</li>
+                <li>Explore the island's charming villages and historic sites.</li>
+                <li>Enjoy the island's vibrant nightlife and party atmosphere.</li>
+                <li>Visit the island's beautiful beaches and scenic coves.</li>
+                <li>Take a boat tour to explore the island's coastline and surrounding islands.</li>
+            </ul>
+        </div>
+        <div class="map">
+            <p>Here is a map of Mykonos with the top attractions marked.</p>
+            
+            
+            
+            
+        </div>
+        
+    </div>
+</body>
+</html>
+<h2 style="font-weight:800; font-size:26px; margin:16px 0 10px;">Map</h2><div style="margin:14px 0 6px; text-align:center;"><img src="https://maps.geoapify.com/v1/staticmap?style=osm-carto&amp;width=900&amp;height=450&amp;zoom=12&amp;center=lonlat:25.3751,37.4553&amp;marker=lonlat:25.3751,37.4553;color:%23e11d48;size:large&amp;marker=lonlat:25.3731,37.4503;color:%23e11d48;size:large&amp;marker=lonlat:25.3651,37.4353;color:%23e11d48;size:large&amp;apiKey=87a858e30d4044379d4e9e2cd9d62519" alt="Map" style="display:block; width:100%; max-width:640px; height:auto; border-radius:14px; margin:12px auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div>
+<hr style="border:none; border-top:1px solid #e5e7eb; margin:22px 0;"><h2 style="font-size:20px; font-weight:800; margin:0 0 10px;">Pictures</h2><div style="text-align:center; margin:14px 0;"><img src="https://images.pexels.com/photos/971011/pexels-photo-971011.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Pic 1" style="display:block; width:100%; max-width:460px; height:auto; border-radius:12px; margin:0 auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div><div style="text-align:center; margin:14px 0;"><img src="https://images.pexels.com/photos/971010/pexels-photo-971010.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Pic 2" style="display:block; width:100%; max-width:460px; height:auto; border-radius:12px; margin:0 auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div><div style="text-align:center; margin:14px 0;"><img src="https://images.pexels.com/photos/18545207/pexels-photo-18545207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Pic 3" style="display:block; width:100%; max-width:460px; height:auto; border-radius:12px; margin:0 auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div>
