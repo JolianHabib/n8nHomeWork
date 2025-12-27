@@ -1,0 +1,48 @@
+=<html>
+<head>
+</head>
+<body>
+<div style="background-color: #f0f0f0; padding: 20px; border-radius: 10px; margin: 50px auto; width: 800px;">
+<h1 style="text-align: center;">Mykonos, Greece</h1>
+<p style="text-align: center;">Discover the vibrant island of Mykonos, known for its stunning beaches, vibrant nightlife, and rich history.</p>
+
+<h2 style="margin-top: 20px;">About Mykonos</h2>
+<p style="margin-bottom: 10px;">Mykonos is a Greek island that is famous for its beautiful beaches, charming whitewashed houses, and vibrant nightlife.</p>
+<p style="margin-bottom: 10px;">The island has a rich history, with evidence of human habitation dating back to the 5th millennium BC.</p>
+<p style="margin-bottom: 20px;">Today, Mykonos is a popular tourist destination, attracting visitors from all over the world.</p>
+
+<h2 style="margin-top: 20px;">Top Attractions</h2>
+<div style="margin-top: 10px;">
+  <h3 style="margin-bottom: 10px;">Paradise Beach</h3>
+  <p style="margin-bottom: 10px;">Paradise Beach is one of the most popular beaches in Mykonos, known for its clear turquoise waters and vibrant nightlife.</p>
+  <p style="margin-bottom: 10px;">The beach is lined with bars, restaurants, and clubs, making it a great spot to enjoy the island's nightlife.</p>
+  <p style="margin-bottom: 10px;">Coordinates: 37.4489, 25.3453</p>
+  <hr style="margin-bottom: 20px;">
+
+  <h3 style="margin-bottom: 10px;">Little Venice</h3>
+  <p style="margin-bottom: 10px;">Little Venice is a charming neighborhood in Mykonos Town, known for its colorful houses and charming streets.</p>
+  <p style="margin-bottom: 10px;">The neighborhood is home to many shops, restaurants, and bars, making it a great spot to explore.</p>
+  <p style="margin-bottom: 10px;">Coordinates: 37.4503, 25.3433</p>
+  <hr style="margin-bottom: 20px;">
+
+  <h3 style="margin-bottom: 10px;">Delos Island</h3>
+  <p style="margin-bottom: 10px;">Delos Island is a small island located off the coast of Mykonos, known for its rich history and archaeological ruins.</p>
+  <p style="margin-bottom: 10px;">The island is home to many ancient temples, theaters, and other ruins, making it a great spot for history buffs.</p>
+  <p style="margin-bottom: 10px;">Coordinates: 37.3913, 25.2613</p>
+</div>
+
+<h2 style="margin-top: 20px;">Local Tips</h2>
+<ul style="margin-bottom: 20px;">
+  <li>Make sure to try some of the local seafood at one of the many restaurants in Mykonos Town.</li>
+  <li>Don't miss the vibrant nightlife in Paradise Beach and Little Venice.</li>
+  <li>Explore the charming streets and alleys of Mykonos Town.</li>
+  <li>Visit the Delos Island to learn about the island's rich history and see the ancient ruins.</li>
+  <li>Take a boat tour to explore the surrounding islands and beaches.</li>
+  <li>Be sure to try some of the local Greek cuisine, such as moussaka and souvlaki.</li>
+</ul>
+
+</div>
+</body>
+</html>
+<h2 style="font-weight:800; font-size:26px; margin:16px 0 10px;">Map</h2><div style="margin:14px 0 6px; text-align:center;"><img src="https://maps.geoapify.com/v1/staticmap?style=osm-carto&amp;width=900&amp;height=450&amp;zoom=12&amp;center=lonlat:25.3453,37.4489&amp;marker=lonlat:25.3453,37.4489;color:%23e11d48;size:large&amp;marker=lonlat:25.3433,37.4503;color:%23e11d48;size:large&amp;marker=lonlat:25.2613,37.3913;color:%23e11d48;size:large&amp;apiKey=87a858e30d4044379d4e9e2cd9d62519" alt="Map" style="display:block; width:100%; max-width:640px; height:auto; border-radius:14px; margin:12px auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div>
+<hr style="border:none; border-top:1px solid #e5e7eb; margin:22px 0;"><h2 style="font-size:20px; font-weight:800; margin:0 0 10px;">Pictures</h2><div style="text-align:center; margin:14px 0;"><img src="https://images.pexels.com/photos/971011/pexels-photo-971011.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Pic 1" style="display:block; width:100%; max-width:460px; height:auto; border-radius:12px; margin:0 auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div><div style="text-align:center; margin:14px 0;"><img src="https://images.pexels.com/photos/971010/pexels-photo-971010.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Pic 2" style="display:block; width:100%; max-width:460px; height:auto; border-radius:12px; margin:0 auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div><div style="text-align:center; margin:14px 0;"><img src="https://images.pexels.com/photos/18545207/pexels-photo-18545207.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200" alt="Pic 3" style="display:block; width:100%; max-width:460px; height:auto; border-radius:12px; margin:0 auto; box-shadow:0 10px 20px rgba(0,0,0,0.12);" /></div>
